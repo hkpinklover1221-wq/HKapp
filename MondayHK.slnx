@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="frontend/frontend.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="MondayHK.AppHost/MondayHK.AppHost.csproj" />
+  <Project Path="MondayHK.Server/MondayHK.Server.csproj" />
+</Solution>
